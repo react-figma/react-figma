@@ -6361,16 +6361,16 @@ write-file-atomic@2.4.1:
     signal-exit "^3.0.2"
 
 ws@^5.2.0:
-  version "5.2.3"
-  resolved "https://registry.yarnpkg.com/ws/-/ws-5.2.3.tgz#05541053414921bc29c63bee14b8b0dd50b07b3d"
-  integrity sha512-jZArVERrMsKUatIdnLzqvcfydI85dvd/Fp1u/VOpfdDWQ4c9qWXe+VIeAbQ5FrDwciAkr+lzofXLz3Kuf26AOA==
+  version "5.2.10"
+  resolved "https://registry.yarnpkg.com/ws/-/ws-5.2.10.tgz#e2556633da226fe5b76be6fe32016b41bec62f4a"
+  integrity sha512-RpKy7osvOxzaYQhldNQY83E0ic3s/ZpO+M4aKu5tdslAR1MBCqUnJprCL0kOtdbJR2ruRN0YUD69MofmluIb8w==
   dependencies:
     async-limiter "~1.0.0"
 
 ws@^7:
-  version "7.5.9"
-  resolved "https://registry.yarnpkg.com/ws/-/ws-7.5.9.tgz#54fa7db29f4c7cec68b1ddd3a89de099942bb591"
-  integrity "sha1-VPp9sp9MfOxosd3TqJ3gmZQrtZE= sha512-F+P9Jil7UiSKSkppIiD94dN07AwvFixvLIj1Og1Rl9GGMuNipJnV9JzjD6XuqmAeiswGvUmNLjr5cFuXwNS77Q=="
+  version "7.5.16"
+  resolved "https://registry.yarnpkg.com/ws/-/ws-7.5.16.tgz#f5a7705cb547fe20c6a12c4f541e01f26550947b"
+  integrity sha512-8CbXTtQSYrAg8TnuSFQ6ZDRN/hNd5hgzFIaB5M+qintUkMQdDJZ0tfKFUP7J4ZMpv4QKhSohzr+DJvxOJx75PQ==
 
 xml-name-validator@^3.0.0:
   version "3.0.0"
